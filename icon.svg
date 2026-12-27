@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="ami-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F24D3E" />
+      <stop offset="1" stop-color="#C72B1E" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="8.5" fill="url(#ami-red)" />
+  <text x="18" y="26.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="25" font-weight="700" fill="#ffffff">Y</text>
+</svg>

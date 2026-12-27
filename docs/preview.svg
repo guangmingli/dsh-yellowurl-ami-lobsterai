@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+  <rect width="960" height="540" fill="#f6f7f9" />
+  <text x="48" y="64" font-size="30" font-weight="700" fill="#17171c">艾米AI找客户 · DeepSeek Harness 连接器</text>
+  <text x="48" y="98" font-size="17" fill="#5a5f6b">OAuth 2.0 授权一次，对话里直接用 mcp__ami__* 工具</text>
+
+  <!-- Step 1 -->
+  <rect x="48" y="140" width="250" height="250" rx="16" fill="#ffffff" stroke="#e3e5ea" stroke-width="2" />
+  <rect x="72" y="164" width="44" height="44" rx="11" fill="#e54334" />
+  <text x="94" y="194" text-anchor="middle" font-size="28" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#ffffff">Y</text>
+  <text x="128" y="184" font-size="17" font-weight="700" fill="#17171c">艾米AI找客户</text>
+  <text x="128" y="204" font-size="13" fill="#8a8f9a">DeepSeek Harness 插件</text>
+  <rect x="72" y="234" width="202" height="62" rx="10" fill="#f5f6f8" stroke="#e3e5ea" />
+  <text x="86" y="258" font-size="13" font-weight="600" fill="#17171c">艾米AI找客户账号</text>
+  <text x="86" y="280" font-size="12" fill="#8a8f9a">未连接</text>
+  <rect x="72" y="316" width="138" height="38" rx="19" fill="#e54334" />
+  <text x="141" y="341" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">连接艾米AI找客户</text>
+  <text x="48" y="418" font-size="13" font-weight="700" fill="#e54334">① 插件页点连接</text>
+
+  <!-- arrow -->
+  <path d="M318 265 H 372" stroke="#b7bcc6" stroke-width="3" stroke-linecap="round" marker-end="url(#a)" />
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b7bcc6" />
+    </marker>
+  </defs>
+
+  <!-- Step 2 -->
+  <rect x="392" y="140" width="230" height="250" rx="16" fill="#ffffff" stroke="#e3e5ea" stroke-width="2" />
+  <text x="416" y="180" font-size="16" font-weight="700" fill="#17171c">授权 · 艾米AI找客户</text>
+  <text x="416" y="208" font-size="12" fill="#5a5f6b">DeepSeek Harness → 艾米AI找客户</text>
+  <rect x="416" y="226" width="182" height="40" rx="8" fill="#f5f6f8" stroke="#e3e5ea" />
+  <text x="428" y="251" font-size="12" fill="#17171c">查询企业信息 · 导出名单</text>
+  <rect x="416" y="278" width="182" height="34" rx="8" fill="#f5f6f8" stroke="#e3e5ea" />
+  <text x="428" y="300" font-size="12" fill="#8a8f9a">手机号登录 / 扫码登录</text>
+  <rect x="416" y="326" width="182" height="38" rx="19" fill="#e54334" />
+  <text x="507" y="351" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">同意授权</text>
+  <text x="392" y="418" font-size="13" font-weight="700" fill="#e54334">② 浏览器登录并同意</text>
+
+  <!-- arrow -->
+  <path d="M632 265 H 686" stroke="#b7bcc6" stroke-width="3" stroke-linecap="round" marker-end="url(#a)" />
+
+  <!-- Step 3 -->
+  <rect x="696" y="140" width="216" height="250" rx="16" fill="#ffffff" stroke="#e3e5ea" stroke-width="2" />
+  <text x="716" y="176" font-size="16" font-weight="700" fill="#17171c">对话</text>
+  <rect x="716" y="194" width="176" height="46" rx="10" fill="#f5f6f8" />
+  <text x="726" y="214" font-size="11" fill="#5a5f6b">艾米，腾讯科技（深圳）</text>
+  <text x="726" y="230" font-size="11" fill="#5a5f6b">有限公司的联系方式？</text>
+  <rect x="716" y="254" width="176" height="62" rx="10" fill="#eef3ff" />
+  <text x="726" y="274" font-size="11" font-weight="600" fill="#2b45d8">mcp__ami__query_contact</text>
+  <text x="726" y="292" font-size="11" fill="#5a5f6b">电话 / 邮箱 · 公开联系方式</text>
+  <text x="726" y="306" font-size="11" fill="#8a8f9a">已连接 · 无需填 AppKey</text>
+  <text x="696" y="418" font-size="13" font-weight="700" fill="#e54334">③ 工具自动可用</text>
+
+  <!-- footer -->
+  <rect x="48" y="446" width="864" height="58" rx="12" fill="#ffffff" stroke="#e3e5ea" />
+  <text x="72" y="472" font-size="13" fill="#17171c">远程 MCP：https://api.yellowurl.cn/mcp</text>
+  <text x="72" y="492" font-size="12" fill="#8a8f9a">工具：verify_company · query_contact · search_company · batch_verify · create_export_task · get_export_task · get_account_status</text>
+</svg>

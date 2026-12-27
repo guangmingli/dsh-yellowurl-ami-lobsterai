@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "艾米AI找客户",
+    "description": "会話の中で中国企業の登記情報や公開連絡先を調べ、リードを探して CSV リストを出力します。",
+    "detail": "docs/DETAIL.md"
+  }
+}
